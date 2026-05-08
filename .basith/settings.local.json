@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/c/Program Files/MongoDB/Server/8.0/bin/mongod.exe\" --dbpath \"C:/data/db\" --port 27017)",
+      "Bash(npm run *)",
+      "Bash(curl -s -X POST http://localhost:5000/api/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"demo@healthcare.gov.in\",\"password\":\"demo1234\"}')",
+      "Bash(python3 -c \"import sys,json; zones=json.load\\(sys.stdin\\); z=zones[0]; print\\('Zone:', z['name']\\); print\\('requiredResources:', z.get\\('requiredResources'\\)\\)\")",
+      "Bash(python3 -c \"import sys,json; r=json.load\\(sys.stdin\\); z=r['zones'][0]; print\\('Zone:', z['zoneName']\\); print\\('requested:', z.get\\('requested'\\)\\); print\\('allocated:', z.get\\('allocated'\\)\\); print\\('totalAllocated:', r.get\\('totalAllocated'\\)\\)\")",
+      "Bash(node seed.js)"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/c/Program Files/MongoDB/Server/8.0/bin/mongod.exe\" --config \"/c/Program Files/MongoDB/Server/8.0/bin/mongod.cfg\")",
+      "Bash(echo \"MongoDB PID: $!\")",
+      "Bash(node server.js)",
+      "Bash(npm run *)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 5173 -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 5174 -ErrorAction SilentlyContinue)"
+    ]
+  }
+}
